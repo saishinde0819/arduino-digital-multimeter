@@ -1,0 +1,9 @@
+Item,Quantity,Notes
+Arduino Nano,1,ATmega328P board
+16x2 LCD with I2C backpack,1,Confirm I2C address
+Precision divider resistors,2 or more,Select values and ratings for intended low-voltage range
+Reference resistor,1,Measure actual resistance; example firmware assumes 10 kOhm
+INA219 module,1,Optional current measurement; check exact board ratings
+Breadboard or PCB,1,Prototype assembly
+Jumper wires,As required,Use secure insulated connections
+Regulated low-voltage DC source,1,Current-limited for testing
